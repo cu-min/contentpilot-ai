@@ -30,6 +30,8 @@ public class Article {
 
     private String keywords;
 
+    private Long productConfigId;
+
     private Long createdBy;
 
     private Long updatedBy;
