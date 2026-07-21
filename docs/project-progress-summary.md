@@ -93,3 +93,9 @@ QA 不得在自动验收中点击最终发布。后续真实平台冒烟也只�
 1. 在受控测试账号上完成四平台草稿/编辑器交接冒烟，不点击最终发布。
 2. 验证生产环境密钥、HTTPS、CORS、noVNC 本机绑定和 SSH 隧道配置。
 3. 逐个更新旧平台账号，将兼容明文转为 `enc:v1:` 密文并核对日志无敏感信息。
+
+## 关联项目
+
+| 项目 | 位置 | 说明 |
+|---|---|---|
+| ai-contentpilot-codebuddy | `<project-root>` | CodeBuddy Agent Team 协作搭建的 MVP 版本（Phase 1-9），用于测试模型能力和 CodeBuddy 多 Agent 协作流程 |
